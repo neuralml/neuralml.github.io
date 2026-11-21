@@ -164,7 +164,7 @@ eLife; 4:e09457 2015 <br>
 [_Probabilistic inference of short-term synaptic plasticity in neocortical microcircuits_](http://dx.doi.org/10.3389/fncom.2013.00075)<br>
 Costa RP, Sjöström PJ and van Rossum MCW<br>
 Frontiers in Computational Neurosci. 7:75, 2013 <br>
-[[code/data](http://modeldb.yale.edu/149914)]
+[[code/data](https://github.com/neuralml/STPinference)]
 
 [_How to train a neuron_](http://dx.doi.org/10.7554/eLife.00491) [Insight on [Pawlak et al. eLife (2013)](http://dx.doi.org/10.7554/eLife.00012)]<br>
 Costa RP, Watt AJ and Sjöström PJ<br>
