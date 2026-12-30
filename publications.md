@@ -26,9 +26,9 @@ BioRxiv:732595
 
 ### Journals and peer-reviewed proceedings
 
-[_Credit assignment via behavioral timescale synaptic plasticity: theoretical frameworks_](https://doi.org/10.1101/2025.06.12.659336)<br>
+[_Theoretical frameworks for credit assignment via behavioral timescale synaptic plasticity_](https://www.nature.com/articles/s41467-026-79000-y)<br>
 Cone I, Clopath C\*, and Costa RP\* (\* equal contribution)<br>
-Nature Comms (to appear)
+Nature Comms, Nov 2026
 
 [_Unifying error and reward action learning: a cerebello-basal ganglia theory_](https://doi.org/10.64898/2026.08.22.745751)<br>
 Garibbo M\*, Filipe C\*, Aitchison L and Costa RP (\* equal contribution)<br>
