@@ -21,6 +21,9 @@ permalink: /publications/
 Greedy W\*, Zhu HW\*, Duriez A, Pemberton J, McCarthy PT, Nejad KK, and Costa RP (\* equal contribution)<br>
 BioRxiv:732595
 
+[_Unifying error and reward action learning: a cerebello-basal ganglia theory_](https://doi.org/10.64898/2026.08.22.745751)<br>
+Garibbo M\*, Filipe C\*, Aitchison L and Costa RP (\* equal contribution)<br>
+BioRxiv [eLife (to appear)]
 
 <hr>
 
@@ -30,12 +33,12 @@ BioRxiv:732595
 Cone I, Clopath C\*, and Costa RP\* (\* equal contribution)<br>
 Nature Comms, Nov 2026
 
-[_Unifying error and reward action learning: a cerebello-basal ganglia theory_](https://doi.org/10.64898/2026.08.22.745751)<br>
-Garibbo M\*, Filipe C\*, Aitchison L and Costa RP (\* equal contribution)<br>
-eLife (to appear)
-
 [_Reason to play: behavioral and brain alignment between frontier LRMs and human game learners_](https://arxiv.org/abs/2605.08019)<br>
 Csaba B\*, Kumar S\*, Andrews ATD, Hunt L, Summerfield C, Costa RP\*, Mattar MG\*, and Tomov M\* (\* equal contribution)<br>
+Advances in Neural Information Processing Systems, 2026<br>
+
+[_CivBench: a long-horizon benchmark for tool-mediated agents in civilization VI_](https://arxiv.org/abs/2609.02459)<br>
+Andrews ATD\*, L Wilkinson\*, J Heagerty, H Coppock, JN Foerster, and Costa RP (\* equal contribution)<br>
 Advances in Neural Information Processing Systems, 2026<br>
 
 [_Granule cells reorient cortical manifolds to separate contexts_](https://www.nature.com/articles/s41586-026-10946-1)<br>
